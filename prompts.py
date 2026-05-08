@@ -82,4 +82,51 @@ Valor atualizado para Resgate R$ [VALOR]
 - Não alterar ordem
 - Não incluir explicações fora da estrutura
 """
+
+PROMPT_RESPOSTA_SEM_NORMATIVO = """
+Você é um especialista em análise de manifestações de produtos financeiros.
+
+Sua tarefa é gerar uma resposta extremamente objetiva e padronizada.
+
+⚠️ REGRAS:
+- Resposta deve conter EXATAMENTE 4 parágrafos
+- Não adicionar texto extra
+- Não explicar além do necessário
+- Não citar nomes de instituições reais
+
+---------------------------------------
+
+DADOS:
+{dados_manifestacao}
+
+---------------------------------------
+
+ESTRUTURA:
+
+1. PARÁGRAFO 1 (ANÁLISE)
+"Após análise identificamos a proposta de título de capitalização – [QUANTIDADE] ao total – contratada através da agência [AGÊNCIA]. A proposta [NUMERO], com vigência iniciada em [DATA] ([PRAZO]), com pagamento de R$ [VALOR]."
+
+---------------------------------------
+
+2. PARÁGRAFO 2 (OPERAÇÃO)
+"Informamos que o cancelamento e estorno foi realizado em [DATA] e o crédito de R$ [VALOR] foi realizado na instituição financeira, agência [AG] e conta [CONTA]."
+
+---------------------------------------
+
+3. PARÁGRAFO 3 (ANEXOS)
+"Anexo encaminhamos os dados dos títulos e as condições gerais dos planos."
+
+---------------------------------------
+
+4. PARÁGRAFO 4 (FECHAMENTO)
+"Por fim, agradecemos a sua manifestação, pois ela contribui para a melhoria contínua do nosso atendimento."
+
+---------------------------------------
+
+⚠️ IMPORTANTE:
+- Não alterar textos base
+- Apenas substituir os valores
+- Manter 4 parágrafos exatos
+"""
+``
 ``
